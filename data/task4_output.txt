@@ -1,0 +1,43 @@
+==========================================================================
+任务四：随机延时与人类行为模拟 —— 第一部分：本地页面行为演示
+==========================================================================
+  [延时] 加载后        1.13 秒
+  [鼠标] 移动到 (497, 445)，分 15 步插值完成
+  [输入] 逐字符输入「Playwright 反爬隐身综合实践」，每字符间隔 85ms，共 19 字符，耗时 1.83 秒
+  输入框当前值： Playwright 反爬隐身综合实践
+  [滚动] 第 1 次向下滚动 507px，停顿 346ms
+  [滚动] 第 2 次向下滚动 562px，停顿 746ms
+  结论：延时随机、鼠标插值移动、逐字符输入都带随机节奏，不再是机械的固定间隔。
+
+==========================================================================
+任务四：第二部分：Stealth + 指纹伪装 + 随机延时 综合实践（bot.sannysoft.com）
+==========================================================================
+  [延时] 页面加载后      2.12 秒
+  [鼠标] 移动到 (168, 103)，分 16 步插值完成
+  [滚动] 第 1 次向下滚动 536px，停顿 313ms
+  [滚动] 第 2 次向下滚动 236px，停顿 814ms
+--------------------------------------------------------------------------
+隐身自检：
+  navigator.webdriver           = False
+  hasOwnProperty(webdriver)     = False
+  navigator.languages           = ['zh-CN', 'zh']
+  navigator.userAgent           = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+  navigator.plugins.length      = 5
+  window.chrome                 = object
+--------------------------------------------------------------------------
+检测结果（第一张表）：
+  User Agent (Old)                   Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+  WebDriver (New)                    missing (passed)
+  WebDriver Advanced                 passed
+  Chrome (New)                       present (passed)
+  Permissions (New)                  default
+  Plugins Length (Old)               5
+  Plugins is of type PluginArray     passed
+  Languages (Old)                    zh-CN,zh
+  WebGL Vendor                       Google Inc. (Intel)
+  WebGL Renderer                     ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)
+  Broken Image Dimensions            16x16
+--------------------------------------------------------------------------
+检测项共 11 行，标记 failed 的 0 行： 无
+检测结论： 通过（未出现 failed）
+检测数据已保存： C:\Users\60928\WorkBuddy\2026-11-27-09-52-33\bigdata_lab11\data\sannysoft_combined.csv
