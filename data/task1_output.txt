@@ -1,0 +1,27 @@
+========================================================================
+任务一：反爬检测原理分析 —— 未隐身基线（bot.sannysoft.com）
+========================================================================
+页面标题： Antibot | URL： https://bot.sannysoft.com/
+navigator.webdriver = True
+navigator.userAgent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36
+navigator.languages = ['zh-CN', 'zh']
+navigator.platform  = Win32
+window.chrome       = object
+------------------------------------------------------------------------
+检测结果（第一张表）：
+  User Agent (Old)                   Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36
+  WebDriver (New)                    present (failed)
+  WebDriver Advanced                 passed
+  Chrome (New)                       present (passed)
+  Permissions (New)                  prompt
+  Plugins Length (Old)               5
+  Plugins is of type PluginArray     passed
+  Languages (Old)                    zh-CN,zh
+  WebGL Vendor                       Google Inc. (Intel)
+  WebGL Renderer                     ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)
+  Broken Image Dimensions            16x16
+------------------------------------------------------------------------
+检测项共 11 行，标记 failed 的 1 行： ['WebDriver (New)']
+已保存： C:\Users\60928\WorkBuddy\2026-11-27-09-52-33\bigdata_lab11\data\sannysoft_baseline.csv
+结论：未隐身时 navigator.webdriver=True，WebDriver 行判为 present (failed)，
+      同时 Headless/Chrome 等特征缺失被标记，页面已识别出自动化浏览器。
