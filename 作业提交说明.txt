@@ -1,0 +1,40 @@
+============================================================
+大数据采集与处理 —— 实验11 Playwright实践（三）反爬检测与浏览器隐身 作业提交说明
+============================================================
+姓名：顾子龙
+学号：112404150229
+班级：软件1242
+
+============================================================
+一、提交材料清单
+============================================================
+1. 大数据采集与处理实验报告-11-已完成.docx  —— 填写完整的实验报告
+2. task1_baseline.py / task2_stealth.py / task3_fingerprint.py / task4_human_behavior.py —— 4个任务的完整代码
+3. human_demo.html                           —— 任务4 本地行为演示页
+4. pw_util.py                                —— 公共辅助模块（代理/重试/sannysoft读取）
+5. data/                                     —— 4个任务运行输出 + 4份sannysoft检测结果CSV
+6. screenshots/                              —— 4张任务截图 + sannysoft检测表原图
+7. README.md                                 —— 项目说明
+8. requirements.txt                          —— 依赖清单
+
+============================================================
+二、实验完成情况
+============================================================
+任务1：未隐身基线，navigator.webdriver=True，WebDriver(New) 标记 present(failed)，11项中1项failed —— 完成
+任务2：Stealth 2.x 隐身，webdriver=False，WebDriver(New) 变为 missing(passed)，0 failed —— 完成
+任务3：手动指纹伪装（UA/locale/viewport/请求头/webdriver属性），0 failed，并记录 sec-ch-ua 残留不一致 —— 完成
+任务4：随机延时+鼠标轨迹+随机滚动+逐字符输入，叠加Stealth综合访问 sannysoft，0 failed —— 完成
+知识点问答：均已作答
+
+============================================================
+三、GitHub 代码仓库
+============================================================
+https://github.com/byjjwl5/bigdata-lab11-stealth
+（公开仓库，默认分支 main，含报告、源码、数据、截图）
+
+============================================================
+四、运行方式
+============================================================
+python -m pip install -r requirements.txt
+python -m playwright install chromium
+依次运行 task1_baseline.py ~ task4_human_behavior.py
