@@ -1,0 +1,12 @@
+﻿检测项,结果
+User Agent (Old),"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36"
+WebDriver (New),missing (passed)
+WebDriver Advanced,passed
+Chrome (New),present (passed)
+Permissions (New),default
+Plugins Length (Old),5
+Plugins is of type PluginArray,passed
+Languages (Old),"zh-CN,zh"
+WebGL Vendor,Intel Inc.
+WebGL Renderer,Intel Iris OpenGL Engine
+Broken Image Dimensions,16x16
