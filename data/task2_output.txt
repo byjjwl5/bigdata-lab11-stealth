@@ -1,0 +1,34 @@
+========================================================================
+任务二：playwright-stealth 2.x 隐身配置与前后对比
+========================================================================
+stealth 对象： <playwright_stealth.stealth.Stealth object at 0x00000145580FEF90>
+navigator.webdriver      = False
+hasOwnProperty(webdriver)= False
+navigator.languages      = ['zh-CN', 'zh']
+navigator.plugins.length = 5
+navigator.userAgent      = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36
+window.chrome            = object
+------------------------------------------------------------------------
+隐身后的检测结果（第一张表）：
+  User Agent (Old)                   Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36
+  WebDriver (New)                    missing (passed)
+  WebDriver Advanced                 passed
+  Chrome (New)                       present (passed)
+  Permissions (New)                  default
+  Plugins Length (Old)               5
+  Plugins is of type PluginArray     passed
+  Languages (Old)                    zh-CN,zh
+  WebGL Vendor                       Intel Inc.
+  WebGL Renderer                     Intel Iris OpenGL Engine
+  Broken Image Dimensions            16x16
+------------------------------------------------------------------------
+检测项共 11 行，标记 failed 的 0 行： 无
+------------------------------------------------------------------------
+隐身前后对比（仅列变化行）：
+  WebDriver (New)                  基线: present (failed)               -> 隐身: missing (passed)
+  Permissions (New)                基线: prompt                         -> 隐身: default
+  WebGL Vendor                     基线: Google Inc. (Intel)            -> 隐身: Intel Inc.
+  WebGL Renderer                   基线: ANGLE (Intel, Intel(R) Iris(R) -> 隐身: Intel Iris OpenGL Engine
+已保存： C:\Users\60928\WorkBuddy\2026-11-27-09-52-33\bigdata_lab11\data\sannysoft_stealth.csv
+结论：webdriver 由 true 变为 false，WebDriver 行不再报 failed，隐身生效；
+      语言保持 zh-CN，与中文界面自洽。
