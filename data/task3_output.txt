@@ -1,0 +1,37 @@
+========================================================================
+任务三：浏览器指纹与请求头伪装（手动配置，不依赖 stealth 插件）
+========================================================================
+设置项：UA=Chrome/131.0.0.0 (Win64)  viewport=1920x1080  screen=1920x1080  locale=zh-CN
+------------------------------------------------------------------------
+【页面内自检】
+  navigator.userAgent          = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+  navigator.platform           = Win32
+  navigator.languages          = ['zh-CN']
+  $(window).width x height     = [1920, 1080]
+  screen.width x height        = [1920, 1080]
+  navigator.webdriver          = False
+  hasOwnProperty(webdriver)    = False
+------------------------------------------------------------------------
+【实际发出的请求头】
+  user-agent      : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.3
+  accept-language : zh-CN
+  referer         : https://www.baidu.com/
+  sec-ch-ua       : "Chromium";v="161", "Not;A=Brand";v="24"
+------------------------------------------------------------------------
+【检测结果】
+  User Agent (Old)                   Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+  WebDriver (New)                    missing (passed)
+  WebDriver Advanced                 passed
+  Chrome (New)                       present (passed)
+  Permissions (New)                  prompt
+  Plugins Length (Old)               5
+  Plugins is of type PluginArray     passed
+  Languages (Old)                    zh-CN
+  WebGL Vendor                       Google Inc. (Intel)
+  WebGL Renderer                     ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)
+  Broken Image Dimensions            16x16
+------------------------------------------------------------------------
+检测项共 11 行，标记 failed 的 0 行： 无
+说明：webdriver 只覆盖原型，hasOwnProperty 为 False，检测方看不出实例属性被改写；
+      UA 为 Chrome/131，与 zh-CN 语言、1920x1080 分辨率、Win32 平台相互自洽。
+已保存： C:\Users\60928\WorkBuddy\2026-11-27-09-52-33\bigdata_lab11\data\sannysoft_fingerprint.csv
